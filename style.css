@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    min-height: 100hv;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 150px;
+}
+.calculator{
+    width: 300px;
+    height: 400px;
+    background-color: black;
+    border-radius: 15px;
+    overflow: hidden;
+}
+input{
+    width: 95%;
+    height: 50px;
+    font-size: 50px;
+    border: none;
+    background-color: rgb(41, 39, 39);
+    color: white;
+    padding: 10px;
+     pointer-events: none;
+}
+.tugmalar{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    padding: 20px 10px;
+}
+button{
+    width: 55px;
+    height: 55px;
+    font-size: 20px;
+    font-weight: 600;
+background-color: gray;
+color: white;
+border-radius: 5px;
+}
+.btn-gold{
+    background-color: rgb(255, 136, 0);
+    color: white;
+}
+.tozalash{
+    background-color: red;
+}
+.hisoblash{
+    background-color: green;
+}
+
+
+
